@@ -1,0 +1,1 @@
+# hackathon_summer_2022_city_awareness_app
